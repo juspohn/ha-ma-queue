@@ -1,0 +1,16 @@
+{
+  "domain": "ma_queue",
+  "name": "Music Assistant queue",
+  "codeowners": [
+    "@juspohn"
+  ],
+  "dependencies": [
+    "music_assistant",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/juspohn/ha-ma-queue",
+  "iot_class": "local_push",
+  "requirements": [],
+  "version": "1.0.0",
+  "issue_tracker": "https://github.com/juspohn/ha-ma-queue/issues"
+}

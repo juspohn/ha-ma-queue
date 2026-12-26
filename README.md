@@ -16,7 +16,7 @@ A YAML-configured integration without entities. It registers two websocket comma
 
 Exactly the two commands above. No entities, no services, no frontend card is included.
 
-## What it adds compared to existing integrations
+## Based on / extends
 
 - The core Music Assistant integration offers the read-only action `music_assistant.get_queue` but no way to edit a queue.
 - The community integration `mass_queue` (Music Assistant Queue Actions) provides richer queue actions and is used by several queue cards. This project is much smaller: it only wraps the existing Music Assistant connection, has no setup flow and exists because a specific dashboard card needed exactly these calls. If you need a broad, maintained feature set, `mass_queue` is likely the better choice.
@@ -26,24 +26,37 @@ Exactly the two commands above. No entities, no services, no frontend card is in
 - Home Assistant with the core `music_assistant` integration set up and connected to a Music Assistant server.
 - The `websocket_api` integration (always present).
 
-## Installation / setup
+## Installation
 
 This repository is private and is not a default HACS repository, so install manually:
 
 1. Copy the folder `custom_components/ma_queue` into the `custom_components` folder of your Home Assistant configuration.
-2. Add `ma_queue:` to `configuration.yaml`.
-3. Restart Home Assistant.
+2. Restart Home Assistant after the next step.
 
-## Configuration / options
+## Setup
 
-None (an empty config schema).
+Add `ma_queue:` to `configuration.yaml` and restart Home Assistant.
 
-## Limitations / known issues
+There are no options: None (an empty config schema).
+
+## Known limits
 
 - It reads the Music Assistant client from the config entry's `runtime_data`, which is an internal detail of the core integration and may change between releases.
 - Any authenticated Home Assistant websocket user can call the commands (no admin restriction).
 - Only the first connected Music Assistant config entry is used.
 - No automated tests are shipped in this repository.
+
+## Update
+
+Install a newer release: replace the whole folder `custom_components/ma_queue` with the one from the release tag (delete files that no longer exist) and restart Home Assistant. Read `CHANGELOG.md` first.
+
+## Rollback
+
+Install an older release tag the same way (replace the whole folder, restart). Take a backup of your Home Assistant configuration before updating; if a newer version changed stored data, restore that backup.
+
+## Removal
+
+Remove `ma_queue:` from `configuration.yaml`, delete the folder `custom_components/ma_queue` and restart Home Assistant. No data is stored.
 
 ## License
 

@@ -46,6 +46,10 @@ There are no options: None (an empty config schema).
 - Only the first connected Music Assistant config entry is used.
 - No automated tests are shipped in this repository.
 
+## Credentials
+
+No credentials are needed and none are stored. The integration has no setup dialog (it is enabled with `ma_queue:` in `configuration.yaml`) and reuses the connection of the Home Assistant Music Assistant integration, which you configure there. This repository contains no secrets.
+
 ## Update
 
 Install a newer release: replace the whole folder `custom_components/ma_queue` with the one from the release tag (delete files that no longer exist) and restart Home Assistant. Read `CHANGELOG.md` first.

@@ -64,4 +64,4 @@ Remove `ma_queue:` from `configuration.yaml`, delete the folder `custom_componen
 
 ## License
 
-Not yet specified.
+MIT License. See the [LICENSE](LICENSE) file.

@@ -1,6 +1,6 @@
 # ha-ma-queue
 
-Home Assistant custom integration `ma_queue` (version 1.0.0): a small websocket bridge to the Music Assistant player queue.
+Home Assistant custom integration `ma_queue` (version 1.0.1): a small websocket bridge to the Music Assistant player queue.
 
 ## What it is
 
@@ -12,7 +12,7 @@ A YAML-configured integration without entities. It registers two websocket comma
 - `ma_queue/action`: `delete`, `next` (move to play next), `up`, `down` (move one position) and `play` (jump to an index) for a queue item.
 - Errors are returned to the websocket client with the code `ma_queue_error`.
 
-## Supported in the current version (1.0.0)
+## Supported in the current version (1.0.1)
 
 Exactly the two commands above. No entities, no services, no frontend card is included.
 
@@ -28,10 +28,12 @@ Exactly the two commands above. No entities, no services, no frontend card is in
 
 ## Installation
 
-This repository is private and is not a default HACS repository, so install manually:
+Via HACS (custom repository):
 
-1. Copy the folder `custom_components/ma_queue` into the `custom_components` folder of your Home Assistant configuration.
-2. Restart Home Assistant after the next step.
+1. In HACS open the menu -> Custom repositories, add `https://github.com/juspohn/ha-ma-queue` with type "Integration".
+2. Install it from HACS and restart Home Assistant.
+
+Manual: copy the folder `custom_components/ma_queue` of this repository into the `custom_components` folder of your Home Assistant configuration and restart Home Assistant.
 
 ## Setup
 
@@ -45,6 +47,7 @@ There are no options: None (an empty config schema).
 - Any authenticated Home Assistant websocket user can call the commands (no admin restriction).
 - Only the first connected Music Assistant config entry is used.
 - No automated tests are shipped in this repository.
+- There are no user-visible texts (no entities, services or dialogs), so there is nothing to translate.
 
 ## Credentials
 

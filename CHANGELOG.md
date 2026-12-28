@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1
+
+No functional change.
+
+- Repository is now public with an MIT license; README installation via HACS custom repository or manual copy.
+- No user-visible texts exist, so no translation files are needed.
+
 ## 1.0.0
 
 First release.
